@@ -8,11 +8,11 @@ I simulated an employee having trouble signing into their work account and used 
 
 The employee submitted a ticket stating that they were unable to sign into their work account.
 
-![Ticket Submission](screenshots/01-incident-submission.webp)
+![Ticket Submission](screenshots/01-incident-submission.png)
 
 I reviewed the ticket, determined its priority, assigned it to the IT Service Desk, and changed the status to In Progress.
 
-![Incoming Ticket](screenshots/02-incoming-incident.webp)
+![Incoming Ticket](screenshots/02-incoming-incident.png)
 
 ## 2. Troubleshooting
 
@@ -22,40 +22,40 @@ My Helpdesk Administrator account did not have access to the logs, so I used the
 
 I reproduced the issue by entering an incorrect password and reviewed the failed sign-in attempts.
 
-![Failed Sign-ins](screenshots/03-failed-sign-in-log.webp)
+![Failed Sign-ins](screenshots/03-failed-sign-in-log.png)
 
 The logs showed error code 50126, indicating an invalid username or password.
 
-![Error Analysis](screenshots/04-analysis.webp)
+![Error Analysis](screenshots/04-analysis.png)
 
 ## 3. Password Reset
 
 I reset the employee's password using the Helpdesk Administrator account.
 
-![Password Reset](screenshots/04-reset-password.webp)
+![Password Reset](screenshots/04-reset-password.png)
 
 The employee was prompted to create a new password when signing in.
 
-![Password Update](screenshots/05-update-password.webp)
+![Password Update](screenshots/05-update-password.png)
 
 ## 4. Verifying the Fix
 
 I reviewed the sign-in logs again to confirm that the employee was able to successfully sign in.
 
-![Before and After](screenshots/06-before-and-after.webp)
+![Before and After](screenshots/06-before-and-after.png)
 
 I also checked the audit logs to confirm that the administrative password reset was successful.
 
-![Audit Log](screenshots/07-admin-reset-confirmation.webp)
+![Audit Log](screenshots/07-admin-reset-confirmation.png)
 
 ## 5. Resolving the Ticket
 
 I returned to ServiceNow, documented my findings and marked the incident as resolved.
 
-![Resolution Notes](screenshots/08-resolution-notes.webp)
+![Resolution Notes](screenshots/08-resolution-notes.png)
 
-![Resolved Ticket](screenshots/09-resolved.webp)
+![Resolved Ticket](screenshots/09-resolved.png)
 
 I then checked the ticket from the employee's perspective to confirm that the resolution was visible.
 
-![Employee View](screenshots/10-employee-resolution.webp)
+![Employee View](screenshots/10-employee-resolution.png)
