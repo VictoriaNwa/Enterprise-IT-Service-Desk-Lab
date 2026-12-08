@@ -32,30 +32,30 @@ The logs showed error code 50126, indicating an invalid username or password.
 
 I reset the employee's password using the Helpdesk Administrator account.
 
-![Password Reset](screenshots/04-reset-password.png)
+![Password Reset](screenshots/05-reset-password.png)
 
 The employee was prompted to create a new password when signing in.
 
-![Password Update](screenshots/05-update-password.png)
+![Password Update](screenshots/06-update-password.png)
 
 ## 4. Verifying the Fix
 
 I reviewed the sign-in logs again to confirm that the employee was able to successfully sign in.
 
-![Before and After](screenshots/06-before-and-after.png)
+![Before and After](screenshots/07-before-and-after.png)
 
 I also checked the audit logs to confirm that the administrative password reset was successful.
 
-![Audit Log](screenshots/07-admin-reset-confirmation.png)
+![Audit Log](screenshots/08-admin-reset-confirmation.png)
 
 ## 5. Resolving the Ticket
 
 I returned to ServiceNow, documented my findings and marked the incident as resolved.
 
-![Resolution Notes](screenshots/08-resolution-notes.png)
+![Resolution Notes](screenshots/09-resolution-notes.png)
 
-![Resolved Ticket](screenshots/09-resolved.png)
+![Resolved Ticket](screenshots/10-resolved.png)
 
 I then checked the ticket from the employee's perspective to confirm that the resolution was visible.
 
-![Employee View](screenshots/10-employee-resolution.png)
+![Employee View](screenshots/11-employee-resolution.png)
