@@ -34,17 +34,17 @@ After signing back into my administrative account, I reviewed the employee's reg
 
 This required the employee to register a new authentication method during their next sign-in, allowing them to configure Microsoft Authenticator on their new device.
 
-![Reregister](screenshots/05-auth-reset.png)
+![Reregister](screenshots/04-auth-reset.png)
 
 ## 4. Verifying the Fix
 
 I checked the audit logs to confirm that the MFA registration was successful.
 
-![Audit](screenshots/07-mfa-audit-log.png)
+![Audit](screenshots/05-mfa-audit-log.png)
 
 ## 5. Resolving the Ticket
 
 I returned to ServiceNow, documented my findings and marked the incident as resolved.
 
-![Resolve](screenshots/08-resolution.png)
+![Resolve](screenshots/06-resolution.png)
 
